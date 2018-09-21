@@ -1,1 +1,1 @@
-Welcome to the NovoG wiki!
+[ALL pages](/pages)
