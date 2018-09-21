@@ -1,4 +1,4 @@
-[Help and Documentation][home]
+[Home][home]
 [Getting Started][gettingstarted]
 
 [home]: https://github.com/SHREC-UF/NovoG/wiki
