@@ -83,7 +83,15 @@ Enter your password when the prompt appears. You are not connected and ready to 
 </details>
 
 ## Transferring Data
+#### SFTP
+SFTP, or secure file transfer, works well for small to medium data transfers and is appropriate for both small and large data files.
 
+If you would like to use a Graphical User Interface, we recommend:
+* [FileZilla](https://filezilla-project.org/download.php?show_all=1) for Windows or MacOS X
+* [WinSCP](http://winscp.net/eng/index.php) for Windows
+* [Cyberduck](http://cyberduck.ch/) for MacOS X
+
+After you have chosen and downloaded a client, configure the client to connect to `login-uf.hcs.ufl.edu`, specifying port number 22. Use your username and password to log in.
 ## Editing your files
 
 ## Using installed software
