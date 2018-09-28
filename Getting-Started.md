@@ -102,3 +102,14 @@ Several methods exist for editing your files on the cluster.
 You can also use your favorite file editor on your local machine, and then transfer the files to the cluster afterward. A caveat to this is that files created on Windows machines usually contain unprintable characters, which may be misinterpreted by Linux command interpreters (shells). If this happens, there is a utility called `dos2unix` that you can use to convert the text file from DOS/Windows formatting to Linux formatting.
 
 ## Using installed software
+Access to installed software is provided through Environment Modules.
+
+The following command can be used to browse the full list of available modules:
+```
+module avail
+```
+
+To load a module, use the following command:
+```
+module load <module_name>
+```
