@@ -14,17 +14,71 @@ For example, if you are referencing the command ssh \<username>@login-uf.hcs.ufl
 ssh smith@login-uf.hcs.ufl.edu
 ```
 
+#### Connecting from Windows
+<table style="border 2px solid black">
+<tr>
+<td>
 <details>
-<summary>Connecting from Windows</summary>
+<summary><i>Expand this section to view instructions for logging in with Windows.</i></summary>
 <p>
+
+Since Microsoft Windows does not come with a built-in SSH client, you must download a client from the web.
+
+We recommend using Cygwin or PuTTY.
+
+**Cygwin**
 TODO
+
+**PuTTY**
+* [Download PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty) to your local machine and start the program
+* Connect to login-uf.hcs.ufl.edu
+* At the login prompt, enter your username (this should be the same as your GatorLink username)
+* Enter your password when prompted. You are now connected and ready to work!
+</td>
+</tr>
+</table>
 </p>
 </details>
 
+#### Connecting from Linux
+<table style="border 2px solid black">
+<tr>
+<td>
 <details>
-<summary>Connecting from Linux</summary>
+<summary><i>Expand this section to view instructions for logging in with Linux/Unix.</i></summary>
 <p>
-TODO
+
+Open a terminal and run
+```
+ssh <username>@login-uf.hcs.ufl.edu
+```
+Enter your password when the prompt appears. You are not connected and ready to work!
+</td>
+</tr>
+</table>
+</p>
+</details>
+
+#### Connecting from MacOS X
+<table style="border 2px solid black">
+<tr>
+<td>
+<details>
+<summary><i>Expand this section to view instructions for logging in with OS X.</i></summary>
+<p>
+
+For OS X users, connection instructions are very similar to those for Linux users.
+
+**Terminal**, the terminal emulation application for OS X, is located in the folder Applications/Utilities.
+
+Start the terminal application and run
+```
+ssh <username>@login-uf.hcs.ufl.edu
+```
+Enter your password when the prompt appears. You are not connected and ready to work!
+</td>
+</tr>
+</table>
 </p>
 </details>
 
