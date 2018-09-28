@@ -93,5 +93,12 @@ If you would like to use a Graphical User Interface, we recommend:
 
 After you have chosen and downloaded a client, configure the client to connect to `login-uf.hcs.ufl.edu`, specifying port number 22. Use your username and password to log in.
 ## Editing your files
+Several methods exist for editing your files on the cluster.
+#### Native Editors
+* **vim** - The visual editor improved (vim) is the traditional Unix editor; however, it is not necessarily the most intuitive editor. [View a tutorial for using vim](https://www.openvim.com/)
+* **emacs** - Emacs is a much heavier duty editor, but again has the problem of having commands that are non-intuitive. [View a tutorial for using emacs](https://www.gnu.org/software/emacs/tour/)
+
+#### External Editors
+You can also use your favorite file editor on your local machine, and then transfer the files to the cluster afterward. A caveat to this is that files created on Windows machines usually contain unprintable characters, which may be misinterpreted by Linux command interpreters (shells). If this happens, there is a utility called `dos2unix` that you can use to convert the text file from DOS/Windows formatting to Linux formatting.
 
 ## Using installed software
