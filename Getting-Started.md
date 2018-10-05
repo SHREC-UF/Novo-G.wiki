@@ -8,12 +8,10 @@ To work on Novo-G you will have to connect to it from your local computer via SS
 
 *Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username.
 
-For example, if you are referencing the command ssh \<username>@login-uf.hcs.ufl.edu and your GatorLink username is smith, you would use the command:
-
+For example, if you are referencing the command ssh \<username>@login-uf.hcs.ufl.edu and your GatorLink username is smith, you would use the command:<br/>
 ```
 ssh smith@login-uf.hcs.ufl.edu
 ```
-
 #### Connecting from Windows
 <table style="border 2px solid black">
 <tr>
@@ -24,7 +22,7 @@ ssh smith@login-uf.hcs.ufl.edu
 
 Since Microsoft Windows does not come with a built-in SSH client, you must download a client from the web.
 
-We recommend using Cygwin or PuTTY.
+We recommend using Cygwin as your SSH client and to host your X11 server. If you'd like something to manage your session information, we recommend using PuTTY.
 
 **Cygwin Installation**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
@@ -37,13 +35,32 @@ We recommend using Cygwin or PuTTY.
 
 *Note:* You can launch the setup program in the future to install new packages and update/remove existing packages.
 
-**Configure and use Cygwin**
+**Setting up the Cygwin X11 server**
+* To have the X11 server start automatically when you log in (recommended), you first need to navigate to the "Startup" folder located at `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Startup`
+* Right click the background of the folder and select New->Shortcut. For the location of the item, copy and paste the following and hit next:<br/>
+```C:\cygwin64\bin\run.exe --quote /usr/bin/bash.exe -l -c "cd; exec /usr/bin/startxwin -- -nowgl -listen tcp"```
+* Name the shortcut `XwinServer`
+
+*Note:* This will start the X11 server automatically next time you log in. Until that time, it will not be running. You can either launch the server automatically or just restart your computer.
+
+**Using Cygwin**  
+Launch the Cygwin Terminal application and run
+```
+ssh <username>@login-uf.hcs.ufl.edu
+```
+Enter your password when the prompt appears. You are now connected and ready to work!
 
 **PuTTY**
 * [Download PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty) to your local machine and start the program
-* Connect to login-uf.hcs.ufl.edu
+* Use `login-uf.hcs.ufl.edu` for your "Host Name"
+* On the left, expand the "SSH" tab and select "X11"
+* Check the box next to "Enable X11 forwarding"
+* For the box that is labeled "X authority file for local display", navigate to your Cygwin Xauthority file. It should be located in a path similar to `C:\cygwin64\home\<username>\.Xauthority`
+* On the left, click on the "Session" tab and start the session by clicking "Open"
 * At the login prompt, enter your username (this should be the same as your GatorLink username)
 * Enter your password when prompted. You are now connected and ready to work!
+
+*Note:* You can save your session by entering a name in the "Saved Sessions" box and clicking the "Save" button to the right.
 </td>
 </tr>
 </table>
