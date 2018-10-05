@@ -26,14 +26,18 @@ Since Microsoft Windows does not come with a built-in SSH client, you must downl
 
 We recommend using Cygwin or PuTTY.
 
-**Cygwin**
+**Cygwin Installation**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
 * Use all default settings until you reach the "Select Packages" page
-* Change view to "Category" and use the search box to find packages. Click the work `Skip` in the "New" column to change it to a version number you want to install. At minimum, install the following packages:
+* Change view to "Category" and use the search box to find packages. Click on the word "Skip" in the "New" column to change it to the version number you'd like to install. At minimum, install the following packages:
   * `openssh` in the "Net" category
   * `xinit` in the "X11" category
   * `xorg-server` in the "X11" category
 * Click "Next" in the bottom right-hand corner, confirm the packages, and finish the install
+
+*Note:* You can launch the setup program in the future to install new packages and update/remove existing packages.
+
+**Configure and use Cygwin**
 
 **PuTTY**
 * [Download PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty) to your local machine and start the program
