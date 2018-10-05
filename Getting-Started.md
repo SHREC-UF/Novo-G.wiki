@@ -62,7 +62,7 @@ Open a terminal and run
 ```
 ssh <username>@login-uf.hcs.ufl.edu
 ```
-Enter your password when the prompt appears. You are not connected and ready to work!
+Enter your password when the prompt appears. You are now connected and ready to work!
 </td>
 </tr>
 </table>
@@ -85,7 +85,7 @@ Start the terminal application and run
 ```
 ssh <username>@login-uf.hcs.ufl.edu
 ```
-Enter your password when the prompt appears. You are not connected and ready to work!
+Enter your password when the prompt appears. You are now connected and ready to work!
 </td>
 </tr>
 </table>
