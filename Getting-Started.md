@@ -124,7 +124,7 @@ Several methods exist for editing your files on the cluster.
 #### Native Editors
 * **vim** - The visual editor improved (vim) is the traditional Unix editor; however, it is not necessarily the most intuitive editor. [View a tutorial for using vim](https://www.openvim.com/)
 * **emacs** - Emacs is a much heavier duty editor, but again has the problem of having commands that are non-intuitive. [View a tutorial for using emacs](https://www.gnu.org/software/emacs/tour/)
-* **VS Code** - VS Code is code editor with development features typically found in an IDE. Code provides comprehensive editing and debugging support, an extensibility model, and lightweight integration with existing tools. [View a tutorial for using VS code](https://code.visualstudio.com/docs/introvideos/basics)
+* **code** - VS Code is code editor with development features typically found in an IDE. Code provides comprehensive editing and debugging support, an extensibility model, and lightweight integration with existing tools. [View a tutorial for using VS code](https://code.visualstudio.com/docs/introvideos/basics)
 
 #### External Editors
 You can also use your favorite file editor on your local machine, and then transfer the files to the cluster afterward. A caveat to this is that files created on Windows machines usually contain unprintable characters, which may be misinterpreted by Linux command interpreters (shells). If this happens, there is a utility called `dos2unix` that you can use to convert the text file from DOS/Windows formatting to Linux formatting.
