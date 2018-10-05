@@ -29,10 +29,10 @@ We recommend using Cygwin or PuTTY.
 **Cygwin**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
 * Use all default settings until you reach the "Select Packages" page
-* Change view to "Category" and use the search box to search for "openssh"
-* Expand the "Net" category. In the "New" column, click on the word "Skip" until it changes to a version number
-* Search for "xinit". Expand the "X11" category and click on the word "Skip" until it changes to a version number
-* Search for "xorg-server". Expand the "X11" category and click on the word "Skip" until it changes to a version number
+* Change view to "Category" and use the search box to find packages. Click the work `Skip` in the "New" column to change it to a version number you want to install. At minimum, install the following packages:
+  * `openssh` in the "Net" category
+  * `xinit` in the "X11" category
+  * `xorg-server` in the "X11" category
 * Click "Next" in the bottom right-hand corner, confirm the packages, and finish the install
 
 **PuTTY**
