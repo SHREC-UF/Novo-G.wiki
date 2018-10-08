@@ -36,7 +36,7 @@ We recommend using Cygwin as your SSH client and to host your X11 server. If you
 *Note:* You can launch the setup program in the future to install new packages and update/remove existing packages.
 
 **Setting up the Cygwin X11 server**
-* To have the X11 server start automatically when you log in (recommended), you first need to navigate to the "Startup" folder located at `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Startup`
+* To have the X11 server start automatically when you log in (recommended), you first need to navigate to the "Startup" folder located at `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
 * Right click the background of the folder and select New->Shortcut. For the location of the item, copy and paste the following and hit next:<br/>
 ```C:\cygwin64\bin\run.exe --quote /usr/bin/bash.exe -l -c "cd; exec /usr/bin/startxwin -- -nowgl -listen tcp"```
 * Name the shortcut `XwinServer`
