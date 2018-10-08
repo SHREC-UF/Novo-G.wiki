@@ -109,6 +109,13 @@ Enter your password when the prompt appears. You are now connected and ready to 
 </p>
 </details>
 
+## Connecting to Compute Nodes
+For the time being, we are using SSH to manually sign into the compute nodes. To do so, you just use SSH with the correct host name. For example, if I wanted access to node 0 in the Star cluster, we would use the following command:
+```
+ssh -X star-00
+```
+We will eventually be using a job scheduler (SLURM) to manage access to the compute nodes. This will make this a little easier.
+
 ## Transferring Data
 #### SFTP
 SFTP, or secure file transfer, works well for small to medium data transfers and is appropriate for both small and large data files.
