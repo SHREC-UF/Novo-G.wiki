@@ -47,7 +47,7 @@ We recommend using Cygwin as your SSH client and to host your X11 server. If you
 ```
 export DISPLAY=:0.0
 ```
-**Using Cygwin X11**
+**Using Cygwin**
 
 Launch the Cygwin Terminal application and run
 ```
