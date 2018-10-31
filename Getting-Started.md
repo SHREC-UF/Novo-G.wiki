@@ -43,17 +43,11 @@ We recommend using Cygwin as your SSH client and to host your X11 server. If you
 
 *Note:* This will start the X11 server automatically next time you log in. Until that time, it will not be running. You can either launch the server automatically or just restart your computer.
 
-**Using Cygwin**
-In Windows, navigate to your cygwin .bashrc file located at:
-```
-C:\cygwin64\home\<username>\.bashrc
-```
-Using a text editor, add the following line to the end of the file:
+* In Windows, navigate to your cygwin .bashrc file located at ```C:\cygwin64\home\<username>\.bashrc```. Using a text editor, add the following line to the end of the file:
 ```
 export DISPLAY=:0.0
 ```
-
-*Note:* You will only need to do the above once. 
+**Using Cygwin X11**
 
 Launch the Cygwin Terminal application and run
 ```
