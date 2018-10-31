@@ -45,9 +45,13 @@ We recommend using Cygwin as your SSH client and to host your X11 server. If you
 
 **Using Cygwin**
 In Windows, navigate to your cygwin .bashrc file located at:
-```C:\cygwin64\home\<username>\.bashrc```
+```
+C:\cygwin64\home\<username>\.bashrc
+```
 Using a text editor, add the following line to the end of the file:
-```export DISPLAY=:0.0```
+```
+export DISPLAY=:0.0
+```
 
 *Note:* You will only need to do the above once. 
 
