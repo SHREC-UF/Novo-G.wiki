@@ -6,11 +6,11 @@ Novo-G uses your UF GatorLink username and password for authentication. If you d
 ## Connecting to Novo-G
 To work on Novo-G you will have to connect to it from your local computer via SSH (terminal session).
 
-*Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username.
+*Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username. \<server> should be replaced with a server name specified below.
 
-For example, if you are referencing the command ssh \<username>@login-uf.hcs.ufl.edu and your GatorLink username is smith, you would use the command:<br/>
+For example, if you are referencing the command ssh \<username>@<server>.hcs.ufl.edu, your GatorLink username is smith, and the server you wished to use is star00, you would use the command:<br/>
 ```
-ssh smith@login-uf.hcs.ufl.edu
+ssh smith@star00.hcs.ufl.edu
 ```
 #### Connecting from Windows
 <table style="border 2px solid black">
