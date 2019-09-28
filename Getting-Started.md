@@ -60,13 +60,13 @@ export DISPLAY=:0.0
 
 Launch the Cygwin Terminal application and run
 ```
-ssh -Y <username>@\<server>.hcs.ufl.edu
+ssh -Y <username>@<server>.hcs.ufl.edu
 ```
 Enter your password when the prompt appears. You are now connected and ready to work!
 
 **PuTTY**
 * [Download PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty) to your local machine and start the program
-* Use `\<server>.hcs.ufl.edu` for your "Host Name"
+* Use `<server>.hcs.ufl.edu` for your "Host Name"
 * On the left, expand the "SSH" tab and select "X11"
 * Check the box next to "Enable X11 forwarding"
 * For the box that is labeled "X authority file for local display", navigate to your Cygwin Xauthority file. It should be located in a path similar to `C:\cygwin64\home\<username>\.Xauthority`
@@ -91,7 +91,7 @@ Enter your password when the prompt appears. You are now connected and ready to 
 
 Open a terminal and run
 ```
-ssh <username>@\<server>.hcs.ufl.edu
+ssh <username>@<server>.hcs.ufl.edu
 ```
 Enter your password when the prompt appears. You are now connected and ready to work!
 </td>
@@ -114,7 +114,7 @@ For OS X users, connection instructions are very similar to those for Linux user
 
 Start the terminal application and run
 ```
-ssh <username>@login-uf.hcs.ufl.edu
+ssh <username>@<server>.hcs.ufl.edu
 ```
 Enter your password when the prompt appears. You are now connected and ready to work!
 </td>
@@ -122,13 +122,6 @@ Enter your password when the prompt appears. You are now connected and ready to 
 </table>
 </p>
 </details>
-
-## Connecting to Compute Nodes
-For the time being, we are using SSH to manually sign into the compute nodes. To do so, you just use SSH with the correct host name. For example, if I wanted access to node 0 in the Star cluster, we would use the following command:
-```
-ssh -X star-00
-```
-We will eventually be using a job scheduler (SLURM) to manage access to the compute nodes. This will make this a little easier.
 
 ## Transferring Data
 #### SFTP
@@ -139,7 +132,7 @@ If you would like to use a Graphical User Interface, we recommend:
 * [WinSCP](http://winscp.net/eng/index.php) for Windows
 * [Cyberduck](http://cyberduck.ch/) for MacOS X
 
-After you have chosen and downloaded a client, configure the client to connect to `login-uf.hcs.ufl.edu`, specifying port number 22. Use your username and password to log in.
+After you have chosen and downloaded a client, configure the client to connect to `<server>.hcs.ufl.edu`, specifying port number 22. Use your username and password to log in.
 ## Editing your files
 Several methods exist for editing your files on the cluster.
 #### Native Editors
