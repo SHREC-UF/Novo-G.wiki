@@ -8,10 +8,19 @@ To work on Novo-G you will have to connect to it from your local computer via SS
 
 *Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username. \<server> should be replaced with a server name specified below.
 
-For example, if you are referencing the command ssh \<username>@<server>.hcs.ufl.edu, your GatorLink username is smith, and the server you wished to use is star00, you would use the command:<br/>
+For example, if you are referencing the command ssh \<username>@\<server>.hcs.ufl.edu, your GatorLink username is smith, and the server you wished to use is star00, you would use the command:<br/>
 ```
 ssh smith@star00.hcs.ufl.edu
 ```
+While the servers are being worked on, only a few servers are available for use. Those servers are:
+```
+* star00 (currently having issues)
+* star01
+* star08
+* star10
+* star11
+```
+
 #### Connecting from Windows
 <table style="border 2px solid black">
 <tr>
@@ -51,13 +60,13 @@ export DISPLAY=:0.0
 
 Launch the Cygwin Terminal application and run
 ```
-ssh -Y <username>@login-uf.hcs.ufl.edu
+ssh -Y <username>@\<server>.hcs.ufl.edu
 ```
 Enter your password when the prompt appears. You are now connected and ready to work!
 
 **PuTTY**
 * [Download PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty) to your local machine and start the program
-* Use `login-uf.hcs.ufl.edu` for your "Host Name"
+* Use `\<server>.hcs.ufl.edu` for your "Host Name"
 * On the left, expand the "SSH" tab and select "X11"
 * Check the box next to "Enable X11 forwarding"
 * For the box that is labeled "X authority file for local display", navigate to your Cygwin Xauthority file. It should be located in a path similar to `C:\cygwin64\home\<username>\.Xauthority`
@@ -82,7 +91,7 @@ Enter your password when the prompt appears. You are now connected and ready to 
 
 Open a terminal and run
 ```
-ssh <username>@login-uf.hcs.ufl.edu
+ssh <username>@\<server>.hcs.ufl.edu
 ```
 Enter your password when the prompt appears. You are now connected and ready to work!
 </td>
