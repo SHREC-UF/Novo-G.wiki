@@ -30,7 +30,13 @@ While the servers are being worked on, only a few servers are available for use.
 
 Since Microsoft Windows does not come with a built-in SSH client, you must download a client from the web.
 
-We recommend using Cygwin as your SSH client and to host your X11 server. If you'd like something to manage your session information, we recommend using PuTTY.
+We recommend using x2Go.  However, if this is giving you trouble we include basic instructions to use Cygwin as your SSH client and to host your X11 server. If you'd like something to manage your session information, we recommend using PuTTY.
+
+**x2go Installation**
+* [Download x2go](https://code.x2go.org/releases/binary-win32/x2goclient/releases/4.1.2.0-2018.06.22/x2goclient-4.1.2.0-2018.06.22-setup.exe) to your local machine and launch the setup program
+* Click on the Session Tab
+* Click on New session
+
 
 **Cygwin Installation**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
