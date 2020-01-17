@@ -8,17 +8,16 @@ To work on Novo-G you will have to connect to it from your local computer via SS
 
 *Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username. \<server> should be replaced with a server name specified below.
 
-For example, if you are referencing the command ssh \<username>@\<server>.hcs.ufl.edu, your GatorLink username is smith, and the server you wished to use is star00, you would use the command:<br/>
+For example, if you are referencing the command ssh \<username>@\<server>.hcs.ufl.edu, your GatorLink username is smith, and the server you wished to use is shrec1, you would use the command:<br/>
 ```
-ssh smith@star00.hcs.ufl.edu
+ssh smith@ece-b312-shrec1.hcs.ufl.edu
 ```
 While the servers are being worked on, only a few servers are available for use. Those servers are:
 ```
-* star00 (currently having issues)
-* star01
-* star08
-* star10
-* star11
+* ece-b312-shrec0
+* ece-b312-shrec1
+* ece-b312-shrec2
+* ece-b312-shrec3
 ```
 
 #### Connecting from Windows
