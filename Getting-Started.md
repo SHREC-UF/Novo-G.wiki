@@ -38,6 +38,7 @@ We recommend using x2Go.  However, if this is giving you trouble we include basi
 * Click on New session
 * Use the following settings:
 ![x2go settings](https://github.com/SHREC-UF/Novo-G/blob/master/x2go_settings.PNG)
+You can change display settings if the size of the terminal or launched application is too big or too small.  Google it
 
 **Cygwin Installation**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
