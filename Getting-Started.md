@@ -36,7 +36,8 @@ We recommend using x2Go.  However, if this is giving you trouble we include basi
 * [Download x2go](https://code.x2go.org/releases/binary-win32/x2goclient/releases/4.1.2.0-2018.06.22/x2goclient-4.1.2.0-2018.06.22-setup.exe) to your local machine and launch the setup program
 * Click on the Session Tab
 * Click on New session
-
+* Use the following settings:
+![x2go settings](https://github.com/SHREC-UF/Novo-G/blob/master/x2go_settings.PNG)
 
 **Cygwin Installation**
 * [Download Cygwin](https://cygwin.com/install.html) to your local machine and launch the setup program
