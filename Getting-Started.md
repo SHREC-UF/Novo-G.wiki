@@ -4,7 +4,7 @@ Novo-G uses your UF GatorLink username and password for authentication. If you d
 *Note about using this guide:* This guide acts only as a high-level overview and is not designed as a step-by-step guide to using Novo-G. For more specific instructions, visit the topic's respective page. Otherwise, Google is your friend.
 
 ## Connecting to Novo-G
-To work on Novo-G you will have to connect to it from your local computer via SSH (terminal session).
+To work on Novo-G you will have to connect to it from your local computer via SSH (terminal session).  This must be done either on UF's wifi on campus or using UF's VPN (more info [here](https://it.ufl.edu/ict/documentation/network-infrastructure/vpn/)).
 
 *Note about using this guide:* For any given command, \<username> should be replaced with the GatorLink username. \<server> should be replaced with a server name specified below.
 
